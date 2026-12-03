@@ -4,7 +4,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Potassium</title>
+
+<!-- Website Icon -->
+<link rel="icon" type="image/png"
+href="https://raw.githubusercontent.com/Its4bo/roblox-followers/main/download.png">
 
 <style>
 * {
@@ -13,41 +18,68 @@
     box-sizing: border-box;
 }
 
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
 body {
     min-height: 100vh;
+    min-height: 100svh;
     background: #0c0c0c;
     color: white;
     font-family: 'Segoe UI', Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow-x: hidden;
 }
 
+/* Dotted background */
 body::before {
     content: "";
     position: fixed;
     inset: 0;
-    background-image: radial-gradient(#292929 1px, transparent 1px);
+
+    background-image: radial-gradient(
+        #292929 1px,
+        transparent 1px
+    );
+
     background-size: 28px 28px;
     pointer-events: none;
 }
 
+/* Main content */
 .hero {
     position: relative;
-    min-height: 432px;
+    z-index: 1;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     text-align: center;
-    padding: 70px 20px 35px;
+    padding: 30px 20px;
 }
 
+/* Main title */
 .hero h1 {
     font-size: clamp(48px, 6vw, 76px);
     font-weight: 800;
     letter-spacing: -2px;
-    margin-bottom: 12px;
     color: #fff;
+    margin-bottom: 12px;
 }
 
+/* Subtitle */
 .hero p {
     max-width: 600px;
     color: #a3a3a3;
@@ -56,10 +88,12 @@ body::before {
     margin-bottom: 30px;
 }
 
+/* Download button */
 .download-button {
     height: 47px;
     min-width: 162px;
     padding: 0 25px;
+
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -67,6 +101,7 @@ body::before {
 
     color: #111;
     background: #fff;
+
     border: 1px solid #fff;
     border-radius: 4px;
 
@@ -91,12 +126,8 @@ body::before {
     stroke-width: 2;
 }
 
+/* Mobile */
 @media (max-width: 600px) {
-    .hero {
-        min-height: 100vh;
-        padding: 40px 20px;
-    }
-
     .hero h1 {
         font-size: 49px;
     }
