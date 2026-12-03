@@ -1,39 +1,36 @@
 
-<div class="download-section">
-    <div class="download-card">
-
-        <div class="card-top">
-            <div class="download-icon">↓</div>
-            <span class="version-tag">LATEST RELEASE</span>
-        </div>
-
-        <h2>Cracked <code>potassium</code></h2>
-        <p>Download the latest version for Windows.</p>
-
-        <a href="#" class="download-button">
-            <span>Download Now</span>
-            <span class="arrow">↗</span>
-        </a>
-
-        <div class="card-divider"></div>
-
-        <div class="download-info">
-            <span>WINDOWS</span>
-            <span class="info-dot"></span>
-            <span>EXE FILE</span>
-        </div>
-
-    </div>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cracked potassium</title>
 
 <style>
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #000 !important;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: white;
+}
+
 .download-section {
     width: 100%;
     display: flex;
     justify-content: center;
     padding: 50px 15px;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 .download-card {
@@ -42,33 +39,17 @@
     width: 100%;
     max-width: 410px;
     padding: 32px;
-    box-sizing: border-box;
     text-align: center;
-    background: #050505;
-    border: 1px solid #252525;
+    background: #080808;
+    border: 1px solid #292929;
     border-radius: 18px;
-    box-shadow: 0 20px 65px rgba(0,0,0,.8);
+    box-shadow: 0 20px 70px rgba(255,255,255,.08);
     transition: .3s ease;
 }
 
-.download-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 15%;
-    width: 70%;
-    height: 1px;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        #ffffff55,
-        transparent
-    );
-}
-
 .download-card:hover {
-    border-color: #444;
-    box-shadow: 0 20px 70px rgba(255,255,255,.06);
+    border-color: #555;
+    box-shadow: 0 20px 80px rgba(255,255,255,.12);
     transform: translateY(-4px);
 }
 
@@ -100,17 +81,14 @@
 }
 
 .download-card h2 {
-    color: #fff;
+    color: white;
     font-size: 30px;
-    font-weight: 700;
-    letter-spacing: -.8px;
     margin: 0 0 10px;
 }
 
 .download-card h2 code {
-    color: #fff;
+    color: white;
     font-family: Consolas, monospace;
-    font-size: .9em;
 }
 
 .download-card p {
@@ -126,7 +104,6 @@
     gap: 15px;
     width: 100%;
     padding: 16px;
-    box-sizing: border-box;
     color: #080808;
     background: #f5f5f5;
     border: 1px solid white;
@@ -139,7 +116,7 @@
 
 .download-button:hover {
     background: #dcdcdc;
-    box-shadow: 0 0 25px rgba(255,255,255,.12);
+    box-shadow: 0 0 25px rgba(255,255,255,.15);
     transform: translateY(-2px);
 }
 
@@ -183,3 +160,36 @@
     }
 }
 </style>
+</head>
+
+<body>
+
+<div class="download-section">
+    <div class="download-card">
+
+        <div class="card-top">
+            <div class="download-icon">↓</div>
+            <span class="version-tag">LATEST RELEASE</span>
+        </div>
+
+        <h2>Cracked <code>potassium</code></h2>
+        <p>Download the latest version for Windows.</p>
+
+        <a href="./potassium.exe" download class="download-button">
+            <span>Download Now</span>
+            <span class="arrow">↗</span>
+        </a>
+
+        <div class="card-divider"></div>
+
+        <div class="download-info">
+            <span>WINDOWS</span>
+            <span class="info-dot"></span>
+            <span>EXE FILE</span>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
