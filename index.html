@@ -1,69 +1,147 @@
 
-<div class="download-container">
-    <h2>Download</h2>
-    <p>Get the latest version below.</p>
+<div class="download-section">
+    <div class="download-card">
 
-    <a href="potassium.exe" download class="download-btn">
-        <span class="download-icon">↓</span>
-        Download
-    </a>
+        <div class="download-top">
+            <div class="download-logo">↓</div>
+            <span class="download-status">LATEST VERSION</span>
+        </div>
 
-    <span class="download-note">Windows • Installer</span>
+        <h2>Download</h2>
+        <p>Get started by downloading the application.</p>
+
+        <a href="#" class="download-button">
+            <span>Download Now</span>
+            <span class="button-arrow">↓</span>
+        </a>
+
+        <div class="download-footer">
+            <span>Windows</span>
+            <span class="footer-dot"></span>
+            <span>Executable File</span>
+        </div>
+
+    </div>
 </div>
 
 <style>
-.download-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
+.download-section {
     width: 100%;
-    margin: 45px auto;
-    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 35px 15px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
 }
 
-.download-container h2 {
-    color: white;
-    font-size: 26px;
-    margin-bottom: 8px;
+.download-card {
+    width: 100%;
+    max-width: 390px;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+    background: linear-gradient(145deg, #111116, #09090d);
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(0,0,0,.4);
+    transition: .3s ease;
 }
 
-.download-container p {
-    color: #999;
-    font-size: 14px;
-    margin-bottom: 22px;
+.download-card:hover {
+    border-color: rgba(130,110,255,.3);
+    box-shadow: 0 15px 55px rgba(90,70,200,.12);
+    transform: translateY(-3px);
 }
 
-.download-btn {
-    display: inline-flex;
+.download-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.download-logo {
+    width: 43px;
+    height: 43px;
+    display: flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
-    padding: 16px 45px;
+    color: #a99aff;
+    font-size: 26px;
+    background: rgba(125,100,255,.12);
+    border: 1px solid rgba(125,100,255,.18);
+    border-radius: 12px;
+}
+
+.download-status {
+    color: #8f82d9;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.download-card h2 {
+    color: #f5f4ff;
+    font-size: 27px;
+    margin: 0 0 9px;
+    font-weight: 700;
+}
+
+.download-card p {
+    color: #85838f;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0 0 26px;
+}
+
+.download-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
     color: white;
     text-decoration: none;
-    font-size: 17px;
-    font-weight: bold;
-    border-radius: 14px;
-    background: linear-gradient(135deg, #7161ff, #4935d4);
-    box-shadow: 0 0 25px rgba(102, 85, 255, .35);
+    font-size: 14px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #6955dc, #4935a9);
+    border: 1px solid rgba(170,150,255,.2);
+    border-radius: 11px;
+    box-shadow: 0 5px 20px rgba(85,65,190,.2);
     transition: all .25s ease;
 }
 
-.download-btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 0 35px rgba(102, 85, 255, .65);
-    background: linear-gradient(135deg, #8174ff, #5945ed);
+.download-button:hover {
+    background: linear-gradient(135deg, #806cf4, #5942c7);
+    box-shadow: 0 5px 28px rgba(110,85,255,.3);
+    transform: translateY(-2px);
 }
 
-.download-icon {
-    font-size: 24px;
+.button-arrow {
+    font-size: 19px;
+    transition: transform .25s ease;
 }
 
-.download-note {
-    color: #777;
-    font-size: 12px;
-    margin-top: 14px;
+.download-button:hover .button-arrow {
+    transform: translateY(3px);
+}
+
+.download-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 20px;
+    color: #686673;
+    font-size: 11px;
+}
+
+.footer-dot {
+    width: 4px;
+    height: 4px;
+    background: #7160cf;
+    border-radius: 50%;
 }
 </style>
