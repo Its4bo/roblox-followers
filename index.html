@@ -2,23 +2,25 @@
 <div class="download-section">
     <div class="download-card">
 
-        <div class="download-top">
-            <div class="download-logo">↓</div>
-            <span class="download-status">LATEST VERSION</span>
+        <div class="card-top">
+            <div class="download-icon">↓</div>
+            <span class="version-tag">LATEST RELEASE</span>
         </div>
 
-        <h2>Download</h2>
-        <p>Get started by downloading the application.</p>
+        <h2>Cracked <code>potassium</code></h2>
+        <p>Download the latest version for Windows.</p>
 
         <a href="#" class="download-button">
             <span>Download Now</span>
-            <span class="button-arrow">↓</span>
+            <span class="arrow">↗</span>
         </a>
 
-        <div class="download-footer">
-            <span>Windows</span>
-            <span class="footer-dot"></span>
-            <span>Executable File</span>
+        <div class="card-divider"></div>
+
+        <div class="download-info">
+            <span>WINDOWS</span>
+            <span class="info-dot"></span>
+            <span>EXE FILE</span>
         </div>
 
     </div>
@@ -29,119 +31,155 @@
     width: 100%;
     display: flex;
     justify-content: center;
-    padding: 35px 15px;
+    padding: 50px 15px;
     box-sizing: border-box;
     font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 .download-card {
+    position: relative;
+    overflow: hidden;
     width: 100%;
-    max-width: 390px;
-    padding: 30px;
+    max-width: 410px;
+    padding: 32px;
     box-sizing: border-box;
     text-align: center;
-    background: linear-gradient(145deg, #111116, #09090d);
-    border: 1px solid rgba(255,255,255,.07);
-    border-radius: 20px;
-    box-shadow: 0 15px 50px rgba(0,0,0,.4);
+    background: #050505;
+    border: 1px solid #252525;
+    border-radius: 18px;
+    box-shadow: 0 20px 65px rgba(0,0,0,.8);
     transition: .3s ease;
 }
 
-.download-card:hover {
-    border-color: rgba(130,110,255,.3);
-    box-shadow: 0 15px 55px rgba(90,70,200,.12);
-    transform: translateY(-3px);
+.download-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 15%;
+    width: 70%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #ffffff55,
+        transparent
+    );
 }
 
-.download-top {
+.download-card:hover {
+    border-color: #444;
+    box-shadow: 0 20px 70px rgba(255,255,255,.06);
+    transform: translateY(-4px);
+}
+
+.card-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
-.download-logo {
-    width: 43px;
-    height: 43px;
+.download-icon {
+    width: 45px;
+    height: 45px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #a99aff;
-    font-size: 26px;
-    background: rgba(125,100,255,.12);
-    border: 1px solid rgba(125,100,255,.18);
+    background: #111;
+    border: 1px solid #303030;
     border-radius: 12px;
+    color: white;
+    font-size: 25px;
 }
 
-.download-status {
-    color: #8f82d9;
+.version-tag {
+    color: #999;
     font-size: 10px;
     font-weight: 700;
-    letter-spacing: 1.5px;
+    letter-spacing: 2px;
 }
 
 .download-card h2 {
-    color: #f5f4ff;
-    font-size: 27px;
-    margin: 0 0 9px;
+    color: #fff;
+    font-size: 30px;
     font-weight: 700;
+    letter-spacing: -.8px;
+    margin: 0 0 10px;
+}
+
+.download-card h2 code {
+    color: #fff;
+    font-family: Consolas, monospace;
+    font-size: .9em;
 }
 
 .download-card p {
-    color: #85838f;
+    color: #858585;
     font-size: 13px;
-    line-height: 1.6;
-    margin: 0 0 26px;
+    margin: 0 0 28px;
 }
 
 .download-button {
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     gap: 15px;
     width: 100%;
-    padding: 15px;
+    padding: 16px;
     box-sizing: border-box;
-    color: white;
-    text-decoration: none;
+    color: #080808;
+    background: #f5f5f5;
+    border: 1px solid white;
+    border-radius: 10px;
     font-size: 14px;
     font-weight: 700;
-    background: linear-gradient(135deg, #6955dc, #4935a9);
-    border: 1px solid rgba(170,150,255,.2);
-    border-radius: 11px;
-    box-shadow: 0 5px 20px rgba(85,65,190,.2);
-    transition: all .25s ease;
+    text-decoration: none;
+    transition: .25s ease;
 }
 
 .download-button:hover {
-    background: linear-gradient(135deg, #806cf4, #5942c7);
-    box-shadow: 0 5px 28px rgba(110,85,255,.3);
+    background: #dcdcdc;
+    box-shadow: 0 0 25px rgba(255,255,255,.12);
     transform: translateY(-2px);
 }
 
-.button-arrow {
-    font-size: 19px;
-    transition: transform .25s ease;
+.arrow {
+    font-size: 18px;
+    transition: .25s ease;
 }
 
-.download-button:hover .button-arrow {
-    transform: translateY(3px);
+.download-button:hover .arrow {
+    transform: translate(3px, -3px);
 }
 
-.download-footer {
+.card-divider {
+    width: 100%;
+    height: 1px;
+    background: #242424;
+    margin: 25px 0 18px;
+}
+
+.download-info {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 9px;
-    margin-top: 20px;
-    color: #686673;
-    font-size: 11px;
+    gap: 10px;
+    color: #777;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
 }
 
-.footer-dot {
+.info-dot {
     width: 4px;
     height: 4px;
-    background: #7160cf;
+    background: #777;
     border-radius: 50%;
+}
+
+@media (max-width: 480px) {
+    .download-card {
+        padding: 25px 20px;
+    }
 }
 </style>
